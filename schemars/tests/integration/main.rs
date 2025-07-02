@@ -49,6 +49,8 @@ mod skip;
 mod smallvec;
 #[cfg(any(feature = "smol_str02", feature = "smol_str03"))]
 mod smol_str;
+#[cfg(feature = "arcstr1")]
+mod arcstr;
 mod std_types;
 mod structs;
 mod transform;
